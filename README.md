@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Travel Booking Platform - Complete Implementation Guide
 
 ## 📋 Project Overview
@@ -588,3 +589,7 @@ For issues or questions:
 **Author**: Samoda Charana Ediriweera <br>
 **University**: University of Sri Jayewardenepura <br>
 **Index No**: ICT/21/836 <br>
+=======
+# smart-travel-booking-platform
+Smart Travel Booking Platform – A distributed microservices-based travel booking system demonstrating inter-service communication using Spring Boot, Feign Client, WebClient, and REST APIs.
+>>>>>>> 3cea11c3c6e54d6a2820c1968f334a2893ef537d
