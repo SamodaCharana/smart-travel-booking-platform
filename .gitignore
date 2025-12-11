@@ -1,0 +1,9 @@
+.idea
+/booking-service/target
+/flight-service/target
+/hotel-service/target
+/notification-service/target
+/payment-service/target
+/user-service/target
+
+

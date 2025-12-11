@@ -1,0 +1,48 @@
+server:
+  port: 8080
+
+application:
+  name: booking-management
+
+spring:
+  application:
+    name: booking-management
+
+  datasource:
+#    url: jdbc:mysql://localhost:3306/booking_db
+#    username: root
+#    password: 12345
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://localhost:3306/booking_db}
+    username: ${SPRING_DATASOURCE_USERNAME:root}
+    password: ${SPRING_DATASOURCE_PASSWORD:12345}
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+services:
+  user:
+    url: http://localhost:8081
+
+  flight:
+    url: http://localhost:8082
+
+  hotel:
+    url: http://localhost:8083
+
+  payment:
+    url: http://localhost:8084
+
+  notification:
+    url: http://localhost:8085
